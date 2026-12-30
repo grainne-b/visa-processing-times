@@ -1,8 +1,8 @@
 name: Scrape processing times
 
 on:
-  schedule:
-    - cron: '0 4 * * *'  # 2pm AEST (UTC+10) daily
+  # schedule:
+  #   - cron: '0 4 * * *'  # 2pm AEST (UTC+10) daily
   workflow_dispatch:       # allow manual runs from the Actions tab
 
 jobs:
